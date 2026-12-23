@@ -1,26 +1,14 @@
 VibeGuard
 
-
-
 Simulation-Based Intelligent Vibration Monitoring and Fault Detection System
-
-
 
 Project Overview
 
-
-
 VibeGuard is an embedded systems and TinyML project designed to monitor vibration signals and detect abnormal operating conditions in rotating equipment.
-
-
 
 The project uses a simulation-based approach to develop and test the complete system without requiring physical hardware.
 
-
-
 Project Objectives
-
-
 
 \- Design and simulate an analog front-end for vibration signal conditioning.
 
@@ -36,15 +24,9 @@ Project Objectives
 
 \- Visualize system information using Grafana.
 
-
-
 System Architecture
 
-
-
 The system follows this general workflow:
-
-
 
 1\. Vibration and current signal generation.
 
@@ -60,23 +42,14 @@ The system follows this general workflow:
 
 7\. Data storage and dashboard visualization.
 
-
-
 Project Status
 
-
-
 Current stage: Initial project setup.
-
-
 
 All results will be clearly identified as simulated or dataset-derived. No physical hardware measurements will be claimed.
 
 
-
 Technologies
-
-
 
 \- Python
 
@@ -98,11 +71,7 @@ Technologies
 
 \- Git and GitHub
 
-
-
 Project Structure
-
-
 
 VibeGuard/
 
@@ -124,25 +93,10 @@ VibeGuard/
 
 └── .gitignore
 
-
-
 Limitations
-
-
 
 This edition is developed without physical hardware. Actual sensor performance, PCB operation, and real-world fault detection must be validated separately using physical equipment.
 
-
-
 Development Plan
 
-
-
 The project will be developed through a structured 10-day simulation-focused plan.
-
-
-
-
-
-This is the readme is it ok
-
