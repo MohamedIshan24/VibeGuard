@@ -41,3 +41,9 @@ sim/models/INA180A2/sbombb4/INA180A2 Test Circuit-PSpiceFiles/
 sim/models/INA180A2/sbombb4/ina180a2 test circuit.dsn
 sim/models/INA180A2/sbombb4/ina180a2 test circuit.opj
 sim/models/INA180A2/sbombb4/library/
+
+# Generated VibeGuard vibration data
+sim/datasets/
+sim/datasets_baseline/
+sim/afe_processed/
+sim/adc_processed/
