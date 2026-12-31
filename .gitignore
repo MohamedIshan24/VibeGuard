@@ -27,3 +27,17 @@ passwd
 **/.history/
 **/*.lck
 **/*.wbk
+
+# KiCad temporary and backup files
+**/.history/
+**/*.lck
+**/*.wbk
+
+# Unneeded nested PCB placeholder
+sim/kicad_sim/VibeGuard_AFE/VibeGuard_Current_Sense/VibeGuard_INA180A2/
+
+# Generated and original PSpice test-circuit files
+sim/models/INA180A2/sbombb4/INA180A2 Test Circuit-PSpiceFiles/
+sim/models/INA180A2/sbombb4/ina180a2 test circuit.dsn
+sim/models/INA180A2/sbombb4/ina180a2 test circuit.opj
+sim/models/INA180A2/sbombb4/library/
