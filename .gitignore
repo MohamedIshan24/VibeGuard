@@ -23,3 +23,7 @@ passwd
 # Generated files
 *.pyc
 .DS_Store
+
+**/.history/
+**/*.lck
+**/*.wbk
